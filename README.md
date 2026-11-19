@@ -25,6 +25,23 @@ Estudiante de **Ingeniería de Sistemas y Computación** en la **Universidad del
 
 🌐 **Mira mi portafolio:** [juanda2312.github.io/portafolio](https://juanda2312.github.io/portafolio/)
 
+#### 🎮 [E-Commerce Marketplace Gamer](https://github.com/ShanT237/EcommerceProductosGamer) — Marketplace Multi-Vendedor Full Stack
+Un marketplace multi-vendedor de productos gaming (periféricos, mobiliario de setup, juegos físicos, licencias digitales y combos), desarrollado para *Programación Avanzada / Ingeniería de Software* en la Universidad del Quindío con **Domain-Driven Design** y **Clean Architecture**. Proyecto en equipo con [Santiago Torres](https://github.com/ShanT237) y [José Bedoya](https://github.com/thelegendsxv), ya con frontend en Angular y desplegado en producción.
+
+🔗 **[Probar la demo en vivo](https://ecommerce-productos-gamer.vercel.app/)** · [API y Swagger](https://gamerzone-backend-2tlc.onrender.com/swagger-ui.html)
+<sub>El backend corre en el plan gratuito de Render: si estaba inactivo, la primera carga puede tardar un poco.</sub>
+
+- **Modelo de dominio rico:** raíces de agregado (`Producto`, `Compra`, `Cupon`, `ConversacionChat`), objetos de valor como `record` de Java y constructores privados con métodos de fábrica que protegen las invariantes (stock nunca negativo, reembolso dentro de 48 h, una reseña por compra, productos exclusivos, preventas)
+- **72 casos de uso** de compras y checkout, catálogo, combos, reseñas y puntos, wishlist y notificaciones, cuentas y reportes, chat e IA
+- **Carrito y pedidos atómicos:** el carrito se paga como un pedido de todo o nada, con cupones de un solo uso por comprador y reglas validadas antes de descontar stock
+- **Seguridad:** Spring Security con JWT (roles `COMPRADOR` / `VENDEDOR`), contraseñas con BCrypt, identidad siempre tomada del token y recuperación de contraseña por correo con enlaces de un solo uso (solo se guarda el hash del token)
+- **Chat en vivo comprador–vendedor** con Server-Sent Events: mensajes idempotentes, confirmación de lectura y reconexión con historial paginado por cursor
+- **Asistente de IA** (OpenRouter) para compradores y vendedores; la clave vive en el backend y al modelo no viaja ningún dato personal
+- **API REST de 88 endpoints** documentada con Swagger, con búsqueda paginada de catálogo, reportes resueltos en la base de datos, imágenes en Cloudinary y correos con Brevo
+- **Frontend en Angular 21** (componentes standalone, signals y formularios reactivos) con pantallas por rol protegidas con guards
+- **Desplegado en producción:** Vercel (frontend), Render (backend) y Aiven (MariaDB gestionada)
+- **Pruebas:** repositorios con `@DataJpaTest`, endpoints con seguridad (401 / 403 / 201), pruebas de integración de punta a punta con `MockMvc` y pruebas del frontend con Vitest
+
 #### 🏢 [PropTech](https://github.com/Juanda2312/PropTech) — Plataforma Inteligente de Gestión Inmobiliaria
 Un sistema full stack que va más allá del CRUD: gestiona inmuebles, clientes, asesores, visitas y operaciones, y analiza el comportamiento comercial. Sus colecciones principales (tabla hash, árbol AVL, grafo, pila, colas y lista enlazada) son **implementaciones propias, sin `java.util`**.
 
@@ -37,15 +54,6 @@ Un sistema full stack que va más allá del CRUD: gestiona inmuebles, clientes, 
 - **Motor de recomendaciones** con puntaje de 0 a 100, alertas automáticas y detección de comportamientos inusuales
 - **PropBot:** asistente con IA (LLM vía OpenRouter) con datos en vivo; las peticiones pasan por el backend, que mantiene la clave fuera del navegador y limita el modelo y los tokens
 - **Dos roles:** panel de administración y portal del cliente, con persistencia en JSON
-
-#### 🎮 [E-Commerce Marketplace Gamer](https://github.com/ShanT237/EcommerceProductosGamer) — Backend de Marketplace Multi-Vendedor
-Un marketplace multi-vendedor de productos gaming (periféricos, mobiliario de setup, juegos físicos, licencias digitales y combos), desarrollado para *Programación Avanzada / Ingeniería de Software* en la Universidad del Quindío con **Domain-Driven Design** y **Clean Architecture**. Proyecto en equipo con [Santiago Torres](https://github.com/ShanT237) y [José Bedoya](https://github.com/thelegendsxv); el frontend en Angular está planeado.
-
-- **Modelo de dominio rico:** raíces de agregado (`Producto`, `Compra`), objetos de valor como `record` de Java y constructores privados con métodos de fábrica que protegen las invariantes (stock nunca negativo, reembolso dentro de 48 h, una reseña por compra, productos exclusivos, preventas)
-- **37 casos de uso** de compras, catálogo, combos, reseñas y puntos, wishlist y notificaciones, cuentas y reportes
-- **Seguridad:** Spring Security con JWT (roles `COMPRADOR` / `VENDEDOR`), contraseñas con BCrypt y la identidad del usuario siempre tomada del token
-- **API REST** documentada con Swagger, con búsqueda paginada de catálogo y reportes de ventas y más vendidos resueltos en la base de datos (H2 por defecto, perfil MariaDB)
-- **Pruebas:** repositorios con `@DataJpaTest`, endpoints con seguridad (401 / 403 / 201) y una prueba de integración de punta a punta con `MockMvc`
 
 #### 🛒 [ListaMercado](https://github.com/Juanda2312/ListaMercado) — App Offline para Organizar el Mercado
 Una app Android 100% offline para organizar las compras: gestiona productos y supermercados, arma la lista con totales por supermercado y controla un presupuesto con el saldo restante.
@@ -80,6 +88,39 @@ My personal portfolio (bilingual ES/EN, plain HTML, CSS and JavaScript): **[juan
 
 ## 🚀 Featured Projects
 
+### 🎮 [E-Commerce Marketplace Gamer](https://github.com/ShanT237/EcommerceProductosGamer) — Full Stack Multi-Vendor Marketplace
+A multi-vendor marketplace for gaming products (peripherals, setup furniture, physical games, digital licenses and combos), built for *Advanced Programming / Software Engineering* at Universidad del Quindío with **Domain-Driven Design** and **Clean Architecture**. Team project with [Santiago Torres](https://github.com/ShanT237) and [José Bedoya](https://github.com/thelegendsxv), now with an Angular frontend and deployed to production.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-Vercel-000000?style=flat&logo=vercel&logoColor=white)](https://ecommerce-productos-gamer.vercel.app/)
+[![API](https://img.shields.io/badge/API_docs-Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)](https://gamerzone-backend-2tlc.onrender.com/swagger-ui.html)
+
+> The backend runs on Render's free tier, so the first request after inactivity can take a while.
+
+- **Rich domain model:** aggregate roots (`Producto`, `Compra`, `Cupon`, `ConversacionChat`), value objects as Java records, private constructors with factory methods that enforce business invariants (stock never negative, refunds within 48 h, one review per purchase, exclusive products, pre-sales)
+- **72 use cases** across purchases and checkout, catalog, combos, reviews and loyalty points, wishlists and notifications, accounts, reports, chat and AI
+- **Cart and atomic orders:** the cart is paid as a single all-or-nothing order, with one-use-per-buyer coupons and every rule validated before stock is touched
+- **Security:** Spring Security with JWT (role-based `COMPRADOR` / `VENDEDOR`), BCrypt-hashed passwords, user identity always taken from the token, and email password recovery with one-time links (only the token hash is stored)
+- **Live buyer–seller chat** over Server-Sent Events: idempotent messages, read receipts and reconnection with cursor-paginated history
+- **AI assistant** (OpenRouter) for buyers and sellers; the API key stays on the backend and no personal data is sent to the model
+- **REST API with 88 endpoints** documented with Swagger, with paginated catalog search, reports resolved in the database, image uploads to Cloudinary and emails through Brevo
+- **Angular 21 frontend** (standalone components, signals and reactive forms) with role-based screens protected by guards
+- **Deployed to production:** Vercel (frontend), Render (backend) and Aiven (managed MariaDB)
+- **Testing:** `@DataJpaTest` repository tests, secured endpoint tests (401 / 403 / 201), end-to-end integration tests with `MockMvc`, and frontend tests with Vitest
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_21-DD0031?style=flat&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![DDD](https://img.shields.io/badge/DDD_+_Clean_Architecture-7B2CBF?style=flat)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
+![Aiven](https://img.shields.io/badge/Aiven-FF3554?style=flat&logo=aiven&logoColor=white)
+
+---
+
 ### 🏢 [PropTech](https://github.com/Juanda2312/PropTech) — Smart Real Estate Management Platform
 A full stack real estate system that goes beyond CRUD: it manages properties, clients, advisors, visits and deals, and analyzes commercial behavior. Its core collections (hash table, AVL tree, graph, stack, queues, linked list) are **custom implementations, without `java.util`**.
 
@@ -104,24 +145,6 @@ A full stack real estate system that goes beyond CRUD: it manages properties, cl
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
-
----
-
-### 🎮 [E-Commerce Marketplace Gamer](https://github.com/ShanT237/EcommerceProductosGamer) — Multi-Vendor Marketplace Backend
-A multi-vendor marketplace for gaming products (peripherals, setup furniture, physical games, digital licenses and combos), built for *Advanced Programming / Software Engineering* at Universidad del Quindío with **Domain-Driven Design** and **Clean Architecture**. Team project with [Santiago Torres](https://github.com/ShanT237) and [José Bedoya](https://github.com/thelegendsxv); Angular frontend planned.
-
-- **Rich domain model:** aggregate roots (`Producto`, `Compra`), value objects as Java records, private constructors with factory methods that enforce business invariants (stock never negative, refunds within 48 h, one review per purchase, exclusive products, pre-sales)
-- **37 use cases** across purchases, catalog, combos, reviews and loyalty points, wishlists and notifications, accounts, and reports
-- **Security:** Spring Security with JWT (role-based `COMPRADOR` / `VENDEDOR`), BCrypt-hashed passwords, and user identity always taken from the token
-- **REST API** documented with Swagger, with paginated catalog search and sales / best-seller reports resolved in the database (H2 by default, MariaDB profile)
-- **Testing:** `@DataJpaTest` repository tests, secured endpoint tests (401 / 403 / 201), and an end-to-end integration test with `MockMvc`
-
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![DDD](https://img.shields.io/badge/DDD_+_Clean_Architecture-7B2CBF?style=flat)
 
 ---
 
@@ -171,6 +194,8 @@ Final project for *Databases I* at Universidad del Quindío: a desktop applicati
 
 **Backend**
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
@@ -186,16 +211,17 @@ Final project for *Databases I* at Universidad del Quindío: a desktop applicati
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 
-**DevOps & Tools**
+**DevOps, Cloud & Tools**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
+![Aiven](https://img.shields.io/badge/Aiven-FF3554?style=flat&logo=aiven&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
 
 **Concepts**
-Data Structures & Algorithms · REST API Design · DDD & Clean Architecture · JWT Security · Unit & Integration Testing · OOP · Relational Databases
+Data Structures & Algorithms · REST API Design · DDD & Clean Architecture · JWT Security · Real-time Messaging (SSE) · AI Assistant Integration · Unit & Integration Testing · OOP · Relational Databases
 
 ---
 
