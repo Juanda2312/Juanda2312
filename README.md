@@ -74,6 +74,40 @@ Proyecto final de *Bases de Datos I* en la Universidad del Quindío: una aplicac
 - **Arquitectura en tres capas** (presentación, lógica y datos) y despliegue de SQL Server con Docker
 - **Demo ejecutable para Windows, Linux y macOS:** [descarga el archivo de tu sistema](https://github.com/Juanda2312/relational-inventory-db/releases/latest) y ábrelo sin instalar nada (versión con SQLite; el proyecto original con SQL Server está en [ShanT237/relational-inventory-db](https://github.com/ShanT237/relational-inventory-db))
 
+#### 🧭 [DevQuest](https://github.com/Juanda2312/DevQuest) — Simulador de Decisiones de Desarrollo
+Simulador web para practicar decisiones de desarrollo en tres misiones: revisar pull requests (CazaBugs), comparar alternativas de despliegue (Deploy) y organizar un sprint. La demo funciona sin crear cuenta; los motores deterministas conservan la evidencia y los resultados, mientras la IA aporta sugerencias opcionales.
+
+🔗 **[Abrir DevQuest](https://juanda2312.github.io/DevQuest/)** · [Video de presentación](https://youtu.be/e9owaOAJjOc)
+
+- **CazaBugs:** revisa pull requests con autor, checks de CI y diff; permite señalar hasta tres líneas, contrastar la opinión de IA y aprobar o pedir cambios. Los tests ocultos determinan el resultado.
+- **Deploy:** compara tres variantes A/B/C con etiquetas aleatorias y decide cuál integrar o corregir; los tests ocultos pueden activar un incidente y un post-mortem con evidencia.
+- **Liderazgo de Sprint:** asigna tres tareas a tres perfiles, simula el sprint y compara las seis permutaciones posibles; puedes consultar, aplicar o ignorar la sugerencia de IA.
+- **Decisiones con evidencia:** la IA no ejecuta el código de los tickets ni decide puntuaciones, merges o resultados; los modos comparten el perfil de la sesión y pueden iniciarse en cualquier orden.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-7E57C2?style=flat)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
+
+#### 🎱 [Bingo LAN](https://github.com/Juanda2312/bingo_lan) — Bingo por Red Local para Android y Windows
+App de bingo hecha con Flutter para Android y Windows. Puedes dirigir el sorteo desde un equipo, jugar conectado a un locutor por red local o usar cartones sin conexión. Cada jugador prepara sus propios cartones.
+
+🔗 **[Descargar para Android o Windows](https://github.com/Juanda2312/bingo_lan/releases/tag/v1.0.0)**
+
+- **Control del locutor:** saca los números al azar, activa opcionalmente la voz y comparte la dirección IP:puerto de la partida.
+- **Partida con locutor:** cada jugador prepara de 1 a 6 cartones; los números recibidos se marcan automáticamente, y también se pueden marcar o desmarcar manualmente.
+- **Conexión LAN:** busca automáticamente al locutor en la red local o permite conectarse escribiendo su dirección IP; los números se sincronizan en tiempo real.
+- **Modo sin conexión:** crea y marca cartones sin locutor, internet ni red local; la pantalla permanece encendida durante la partida.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-0082FC?style=flat)
+![UDP](https://img.shields.io/badge/UDP-6F42C1?style=flat)
+
 *Más abajo encuentras el stack tecnológico, certificaciones y estadísticas.*
 
 </details>
@@ -182,12 +216,52 @@ Final project for *Databases I* at Universidad del Quindío: a desktop applicati
 
 ---
 
+### 🧭 [DevQuest](https://github.com/Juanda2312/DevQuest) — Development Decision Simulator
+A web-based simulator for practicing software development decisions through three missions: reviewing pull requests (CazaBugs), comparing deployment options (Deploy), and leading a sprint. The demo requires no account; deterministic engines preserve the evidence and outcomes while AI provides optional suggestions.
+
+[![Live demo](https://img.shields.io/badge/Play_DevQuest-GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)](https://juanda2312.github.io/DevQuest/)
+[![Presentation video](https://img.shields.io/badge/Presentation-YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/e9owaOAJjOc)
+
+- **CazaBugs:** review pull requests with the author, CI checks and a diff; mark up to three lines, weigh the AI opinion and approve or request changes. Hidden tests determine the outcome.
+- **Deploy:** compare three randomly relabeled A/B/C variants and choose one to merge or correct; hidden tests can trigger an incident and an evidence-based post-mortem.
+- **Sprint Leadership:** assign three tasks to three profiles, simulate the sprint and compare all six permutations; the AI suggestion can be reviewed, accepted or ignored.
+- **Evidence-based decisions:** AI does not execute ticket code or determine scores, merges or outcomes; the missions share a session profile and can be started in any order.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-7E57C2?style=flat)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
+
+---
+
+### 🎱 [Bingo LAN](https://github.com/Juanda2312/bingo_lan) — Local Network Bingo for Android and Windows
+A Flutter bingo app for Android and Windows. Host a draw from one device, play with a caller over a local network, or use bingo cards offline. Each player creates their own cards.
+
+[![Download Android or Windows](https://img.shields.io/badge/Download-Android_or_Windows-3DDC84?style=flat&logo=android&logoColor=white)](https://github.com/Juanda2312/bingo_lan/releases/tag/v1.0.0)
+
+- **Caller controls:** draw numbers at random, optionally announce them by voice and share the game's IP:port address.
+- **Play with a caller:** each player creates 1 to 6 cards; called numbers are marked automatically, and cards can also be marked or unmarked manually.
+- **LAN connection:** discover the caller automatically on the local network or connect by IP; called numbers are synchronized in real time.
+- **Offline mode:** create and mark cards without a caller, internet or local network; the screen stays on during the game.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-0082FC?style=flat)
+![UDP](https://img.shields.io/badge/UDP-6F42C1?style=flat)
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white)
@@ -201,9 +275,15 @@ Final project for *Databases I* at Universidad del Quindío: a desktop applicati
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
 
 **Frontend & Mobile**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+**Platforms**
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
 
 **Databases**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -219,6 +299,13 @@ Final project for *Databases I* at Universidad del Quindío: a desktop applicati
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 ![Aiven](https://img.shields.io/badge/Aiven-FF3554?style=flat&logo=aiven&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
+
+**Services & Protocols**
+![OpenRouter](https://img.shields.io/badge/OpenRouter-7E57C2?style=flat)
+![WebSocket](https://img.shields.io/badge/WebSocket-0082FC?style=flat)
+![UDP](https://img.shields.io/badge/UDP-6F42C1?style=flat)
 
 **Concepts**
 Data Structures & Algorithms · REST API Design · DDD & Clean Architecture · JWT Security · Real-time Messaging (SSE) · AI Assistant Integration · Unit & Integration Testing · OOP · Relational Databases
